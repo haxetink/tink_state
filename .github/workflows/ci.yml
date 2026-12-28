@@ -22,7 +22,7 @@ jobs:
           - node
           - node -D tink_state.legacy_binding_options
           - js
-          - java -D jvm
+          - jvm
           - cpp
           - php
 
